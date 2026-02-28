@@ -1,0 +1,452 @@
+pythonanywhere admin 
+name = Maxproject
+password=maxgen2000
+
+
+Admin API
+GET = https://maxproject.pythonanywhere.com/api/admin/
+POST = https://maxproject.pythonanywhere.com/api/admin/
+
+
+Formate:
+    
+        STATUS_CHOICES = (
+        ('Active', 'Active'),
+        ('Inactive', 'Inactive'),)
+        {
+    "id": 9,
+    "name": "seema",(required)
+    "email": "mkloiui@gmail.com",(required,unique)
+    "phone": 3434567889,(required)
+    "password": "cvb",(required)
+    "status": "Active",
+    "created_at": "2026-02-18",
+    "updated_at": "2026-02-18"
+}
+Admin-login 
+
+GET = https://maxproject.pythonanywhere.com/api/admin/login/
+
+
+Services API
+
+GET = https://maxproject.pythonanywhere.com/services/
+POST = https://maxproject.pythonanywhere.com/services/
+PATCH = https://maxproject.pythonanywhere.com/services/1/   <----pass services id
+DELETE = https://maxproject.pythonanywhere.com/services/3/  <-----pass services id
+
+Format:
+ STATUS_CHOICES = (
+        ('Active', 'Active'),
+        ('Inactive', 'Inactive'),
+    )
+{
+id": 4,
+        "name": "Sharma",(required)
+        "image": "/media/download_1_8Q01UZi.webp",(required)
+        "title": "sddf",(required)
+        "subject": "Devloper",
+        "short_description": "wefwef",
+        "description": "scdscc",(required)
+        "status": "Active",
+        "created_at": "2026-02-17",
+        "updated_at": "2026-02-17"
+        }
+        {description: CharField to change json fields}
+
+
+Portfolio API
+
+GET  = https://maxproject.pythonanywhere.com/portfolio/3/
+POST = https://maxproject.pythonanywhere.com/portfolio/
+PATCH = https://maxproject.pythonanywhere.com/portfolio/2/ <-------pass Portfolio Id
+DELETE = https://maxproject.pythonanywhere.com/portfolio/3/  <------Pass Portfolio id
+
+Formate=
+            TYPE_CHOICE=(
+                ('App','App'),
+                ('Website','Website'),
+                ('Dashboard','Dashboard'),
+
+            )
+            STATUS_CHOICES = (
+                ('Active', 'Active'),
+                ('Inactive', 'Inactive'),
+            )
+        {
+        "id": 5,
+                    "name": "Nisha", (required)
+                    "image": "/media/portfolio/download_8kes1S9.webp",(required)
+                    "type": "Website",(required)
+                    "technology": "yessss",(required)
+                    "status": "Active",
+                    "created_at": "2026-02-18"
+            
+        }
+Testimonial API
+
+GET = https://maxproject.pythonanywhere.com/testimonial/
+POST = https://maxproject.pythonanywhere.com/testimonial/
+PATCH = https://maxproject.pythonanywhere.com/testimonial/1/   <------Pass Testimonial Id
+DELETE =https://maxproject.pythonanywhere.com/testimonial/4/   <------Pass Testimonial Id
+
+
+Formate:
+STATUS_CHOICES = (
+        ('Active', 'Active'),
+        ('Inactive', 'Inactive'),
+    )
+    {
+        "id": 8,(required)
+        "name": "Dhara",
+        "image": "/media/testimonial/download_9c90Oeh.webp",
+        "rating": 10,(required)
+        "review": "very good",(required)
+        "status": "Active",
+        "created_at": "2026-02-18"
+    }
+Clients API
+    GET  = https://maxproject.pythonanywhere.com/clients/
+    POST = https://maxproject.pythonanywhere.com/clients/
+    PATCH = https://maxproject.pythonanywhere.com/clients/1/  <---pass Clients Id
+    DELETE = https://maxproject.pythonanywhere.com/clients/5/ <---Pass Clients Id
+
+Formate  
+    STATUS_CHOICES = (
+            ('Active', 'Active'),
+            ('Inactive', 'Inactive'),
+        )
+    {
+        "id": 4,
+        "name": "Two",(required)
+        "company_name": "cloud",
+        "company_link": "https://www.youtube.com/watch?v=WzuIcK4IxA0&list=RDQet_cKmeDns&index=25",
+        "logo": "/media/download_2_oF6ZH7v.webp",(required)
+        "status": "Active",
+        "created_at": "2026-02-17"
+    }
+Blogs API
+
+GET = https://maxproject.pythonanywhere.com/blogs/
+POST = https://maxproject.pythonanywhere.com/blogs/
+PATCH = https://maxproject.pythonanywhere.com/blogs/2/  <---Pass Blogs Id
+DELETE = https://maxproject.pythonanywhere.com/blogs/1/ <---pass Blogs Id
+
+Formate{
+    STATUS_CHOICES = (
+        ('Active', 'Active'),
+        ('Inactive', 'Inactive'),
+    )
+"id": 4,
+        "title": "My",(required)
+        "content": "mnbvkjhkjh",(required)
+        "slug": "Myyyyyyy",(unique,required)
+        "short_description": "okkkkkk",
+        "featured_image": "/media/download_2_cW45YUX.webp",
+        "status": "Drafts",
+        "publish_date": "2026-03-12T00:00:00Z",(required)
+        "meta_title": "vbnmkjhgfdswer",
+        "meta_descrtiption": "yesnoyesno",
+        "meta_keyword": "zxcvbnm,asdfghjqwertyu",
+        "created_at": "2026-02-17",
+        "updated_at": "2026-02-17"
+}
+
+Contact_inquiries API
+
+GET = https://maxproject.pythonanywhere.com/contact/
+POST = https://maxproject.pythonanywhere.com/contact/
+PATCH = https://maxproject.pythonanywhere.com/contact/
+DELETE = https://maxproject.pythonanywhere.com/contact/
+
+Format :
+
+ INQUIRY_TYPE_CHOICE=(
+        ("General","General"),
+        ("Support","Support"),
+        ("Sales","Sales"),
+        ("Other","Other")
+    )
+    STATUS_CHOICE=(
+        ("New","New"),
+        ("In_progress","In_progress"),
+        ("Resolved","Resolved"),
+        ("Closed","Closed"),
+    )
+     {
+        "id": 5,
+        "full_name": "Kiya",(required)
+        "email": "kiya@gmail.com",(unique,required)
+        "phone": "65434445678",(required)
+        "company_name": "cloud",
+        "subject": "Pyhton",
+        "message": "lkjhgfdsa",(required)
+        "inquiry_type": "General",
+        "status": "New",
+        "created_at": "2026-02-18",
+        "updated_at": "2026-02-18"
+    }
+
+QUOTE_requests API
+
+GET = https://maxproject.pythonanywhere.com/quotes/
+POST = https://maxproject.pythonanywhere.com/quotes/
+PATCH = https://maxproject.pythonanywhere.com/quotes/1/ <------Pass QUOTE_requests Id
+DELETE = https://maxproject.pythonanywhere.com/quotes/3/ <-------Pass QUOTE_requests Id
+
+Format :
+ SERVICE_TYPE_CHOICE=(
+        ('Web Devlopment','Web Devlopment'),
+        ('Mobile App Devlopment','Mobile App Devlopment'),
+        ('Software&Enterprise','Software&Enterprise'),
+        ('Design','Design'),
+        ('Maintenance','Maintenance')
+    )
+    PRIORITY_CHOICE=(
+        ('low','low'),
+        ('medium','medium'),
+        ('high','high')
+    )
+
+    STATUS_CHOICE=(
+        ('new','new'),
+        ('reviewing','reviewing'),
+        ('proposal_sent','proposal_sent'),
+        ('approved','approved'),
+        ('rejected','rejected')
+    )
+
+         {
+        "id": 4,
+        "full_name": "green",(required)
+        "email": "hgj@gmail.com",(required,unique)
+        "phone": "67898765",(required)
+        "company_name": "cloud",
+        "website": "new wbsite",
+        "services_type": "Mobile App Devlopment",
+        "project_title": "new",
+        "project_description": "zxcvbnm",(required)
+        "budget_range": "qwer45/",
+        "expected_start_date": "2026-01-11",
+        "project_duration": "1 year",
+        "file_attachment": "/media/string_PfwM5qh.ipynb",
+        "priority": "low",
+        "status": "new",
+        "created_at": "2026-02-18"
+    }
+
+Internship API
+
+GET = https://maxproject.pythonanywhere.com/internship/
+POST = https://maxproject.pythonanywhere.com/internship/
+PATCH = https://maxproject.pythonanywhere.com/internship/2/  <-----Pass Internship ID
+DELETE = https://maxproject.pythonanywhere.com/internship/3/  <-----Pass Internship ID
+
+Format:
+          CITY_CHOICE = (
+        ('Pune', 'pune'),
+        ('Navi Mumbai', 'navi mumbai'),
+        ('Ahmedabad', 'ahmedabad'),
+    )
+        {
+            "id": 1,
+            "full_name": "Rohit Sharma",
+            "email": "sharma@gmail.com",
+            "contact": "9878767999",
+            "address": "new road",
+            "city": "Navi Mumbai",
+            "techonology": "python django job",
+            "resume": "/media/internship/task.ipynb"
+        }
+
+
+Career API
+
+GET = https://maxproject.pythonanywhere.com/career/
+POST = https://maxproject.pythonanywhere.com/career/
+PATCH = https://maxproject.pythonanywhere.com/career/2/<-----Pass career ID
+DELETE = https://maxproject.pythonanywhere.com/career/3/<-----Pass Career ID
+
+Format:
+        CITY_CHOICE = (
+        ('Pune', 'pune'),
+        ('Navi Mumbai', 'navi mumbai'),
+        ('Ahmedabad', 'ahmedabad'),
+    )
+        {
+                    
+            "id": 1,
+            "full_name": "Dhruv Chitroda",
+            "email": "d@gmail.com",
+            "contact": "8976789877",
+            "address": "mumbai",
+            "city": "Navi Mumbai",
+            "techonology": "Web devlopment job",
+            "resume": "/media/career/task.ipynb"
+        
+
+        }
+Blogs API(Coding cloud)
+
+GET = https://codingcloud.pythonanywhere.com/blogs/
+POST = https://codingcloud.pythonanywhere.com/blogs/
+PATCH =  https://codingcloud.pythonanywhere.com/blogs/1/  <------Pass Blogs id
+DELETE = https://codingcloud.pythonanywhere.com/blogs/1/   <----Pass Blogs id
+
+Format
+ STATUS_CHOICES=(
+        ('Drafts','Drafts'),
+        ('Published','Published'),
+        ('Scheduled','Scheduled'),
+    )
+{
+        "id": 1,
+        "title": "Newproject",
+        "content": "my project",
+        "slug": "plplm",
+        "short_description": "okkkkkk",
+        "featured_image": "/media/download_2.webp",
+        "status": "Drafts",
+        "publish_date": "2026-09-05T00:00:00Z",
+        "meta_title": "vbnmkjhgfdswer",
+        "meta_descrtiption": "yesnoyesno",
+        "meta_keyword": "zxcvbnm,asdfghjqwertyu",
+        "hashtag": "xcvbn",
+        "created_at": "2026-02-24",
+        "updated_at": "2026-02-24"
+    }
+
+Home_sections API :
+GET = https://maxproject.pythonanywhere.com/home_sections/
+POST = https://maxproject.pythonanywhere.com/home_sections/
+PATCH = https://maxproject.pythonanywhere.com/home_sections/1/      <-----pass home_sections id
+DELETE = https://maxproject.pythonanywhere.com/home_sections/1/     <-----pass home_sections id
+
+Format :
+
+{
+    "id": 1,
+    "title": "My project Maxgen",
+    "descriptions": "We are a full-service digital consultantwith the skills and ability to serve the requirements of even the biggest and most complicated businesses worldwide. To ensure that we focus on their needs and",
+    "image": "/media/home_sections/apple.jfif",
+    "status": "Active"
+
+}
+
+Carrer_Internship API :
+
+GET = https://maxproject.pythonanywhere.com/career_internship/
+POST = https://maxproject.pythonanywhere.com/career_internship/
+PATCH = https://maxproject.pythonanywhere.com/career_internship/1/ <-----pass career_internship ID
+DELETE = https://maxproject.pythonanywhere.com/career_internship/1/  <-----pass career_internship ID
+
+Format{
+     PROJECT_CHOICE=(
+        ('withproject','withproject'),
+        ('without-project','without-project')
+    )
+    LOCATION_CHOICE=(('Ahemdabad','ahemdabad'),
+                     ('Pune','pune'),
+                     ('Mumbai','mumbai'))
+    STATUS_CHOICE=(('active','active'),('closed','closed'))
+     {
+        "id": 1,
+        "title": "Python project",
+        "slug": "My new project",
+        "descriptions": "a",
+        "experience": "1 year",
+        "project": "withproject",
+        "location": "Ahemdabad",
+        "status": "active",
+        "created_at": "05:32:37.238461",
+        "updated_at": "05:33:28.726051"
+    }
+    Changes=
+    career_internship:
+
+    GET = https://maxproject.pythonanywhere.com/career_internship/nice/  <----pass by slug name
+
+    patch by slug name:
+
+    PATCH = https://maxproject.pythonanywhere.com/career_internship/nice/  <-----pass by slug name
+}
+
+
+Job_positions API:
+
+GET = https://maxproject.pythonanywhere.com/jobs/
+POST = https://maxproject.pythonanywhere.com/jobs/
+PATCH = https://maxproject.pythonanywhere.com/jobs/1/   <------pass Job_positions id
+DELETE = https://maxproject.pythonanywhere.com/jobs/1/  <------pass Job_positions id
+
+Format{
+     STATUS_CHOICE=(('active','active'),
+                   ('closed','closed'))
+    LOCATION_CHOICE=(('Ahemdabad','ahemdabad'),
+                     ('Mumbai','mumbai'),
+                     ('Pune','pune'),)
+    JOB_TYPE_CHOICE=(('full-time','full-time'),
+                     ('part-time','part-time'),
+                     ('contact','contact'),
+                     ('remote','remote'),
+                     ('hybrid','hybrid'),
+                     ('onsite','onsite'))
+    {
+    "id": 1,
+    "title": "My mexgen project",
+    "slug": "neww",
+    "description": "sdfguiopiuytfgkhvnjbvcvnnxcvbnm,dfghjkbbwertyui",
+    "department": "xcvbnmwertyuio",
+    "job_type": "part-time",
+    "experience_required": "1 year",
+    "salary_range": "3L",
+    "location": "Ahemdabad",
+    "status": "active",
+    "created_at": "10:53:01.092301",
+    "updated_at": "10:56:35.136332"
+    EXPERIENCE_CHOICE=(('fresher','fresher'),
+                       ('experience','experience'))
+    experience=models.CharField(max_length=100,choices=EXPERIENCE_CHOICE,default="fresher")
+}
+Add experience fields
+filter by slug name and experience(fresher,experience)
+and patch by slug name
+}
+Job_positions: 
+patch by slug name
+PATCH = https://maxproject.pythonanywhere.com/jobs/three/  <------pass slug name
+filter by slug name
+GET = https://maxproject.pythonanywhere.com/jobs/three/  <------pass slug name
+filter by experience(fresher,experience)
+GET = https://maxproject.pythonanywhere.com/jobs/experience/ <----pass experience
+GET = https://maxproject.pythonanywhere.com/jobs/fresher/ <=====pass fresher
+
+
+Meta-details API:
+
+GET = https://maxproject.pythonanywhere.com/meta_details/
+POST = https://maxproject.pythonanywhere.com/meta_details/
+PATCH = https://maxproject.pythonanywhere.com/meta_details/1/     <------pass meta_details id
+DELETE = https://maxproject.pythonanywhere.com/meta_details/2/    < pass meta_details id
+  
+
+Format:
+ PAGE_CHOICES = [
+        ('home', 'Home'),
+        ('service', 'Service'),
+        ('internship', 'Internship'),
+        ('portfolio', 'Portfolio'),
+        ('career', 'Career'),
+        ('about', 'About'),
+        ('blogs', 'Blogs'),
+        ('faq', 'FAQ'),
+    ]
+        {
+            "id": 1,
+            "page": "home",
+            "meta_title": "new",
+            "meta_description": "new",
+            "meta_keywords": null
+        }
+
+  
